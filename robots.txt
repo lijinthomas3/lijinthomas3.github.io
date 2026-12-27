@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lijinthomas3.github.io/sitemap.xml
